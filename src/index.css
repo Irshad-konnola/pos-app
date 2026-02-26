@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #18181b;   /* Zinc 900 - Stark Black */
+  --color-brand-hover: #27272a;     /* Zinc 800 */
+  --color-brand-accent: #000000;    
+  
+  --color-surface-base: #fafafa;    /* Zinc 50 - Very subtle off-white */
+  --color-surface-card: #ffffff;    /* Pure white */
+  
+  --color-text-main: #09090b;       /* Zinc 950 - Sharp text */
+  --color-text-muted: #71717a;      /* Zinc 500 - Refined muted text */
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  --radius-pos: 0.5rem; /* Tighter, more modern radius (rounded-lg) */
+}
+
+body {
+  background-color: var(--color-surface-base);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbar for the mobile category pill row but allow scrolling */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.custom-scrollbar::-webkit-scrollbar { width: 6px; }
